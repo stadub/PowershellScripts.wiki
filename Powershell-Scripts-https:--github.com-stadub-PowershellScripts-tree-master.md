@@ -1,6 +1,6 @@
 Powershell Scripts
 
-[Base64String](https://github.com/stadub/PowershellScripts/blob/master/Shared-Functions/Base64String/README.md)- Convert text from/to Base 64 String
+[Base64String](https://github.com/stadub/PowershellScripts/tree/base64tring/Shared-Functions/Base64String)- Convert text from/to Base 64 String
 
 [![PowerShell 4, 5 & Core on Windows build](https://ci.appveyor.com/api/projects/status/7nunpf138bmp7ogf/branch/master?svg=true)](https://ci.appveyor.com/project/stadub/powershellscripts-v9ncj/branch/master)
 [![Linux & MacOS build](https://img.shields.io/travis/stadub/PowershellScripts/master.svg?label=linux/macos+build)](https://travis-ci.org/stadub/PowershellScripts)
